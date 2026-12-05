@@ -44,7 +44,7 @@ CS @ **Rutgers** (Data Science minor). I build things end to end: **iOS apps** p
 ## 🏆 Shipped for real users
 
 <p>
-<a href="https://github.com/suraj-nis/gaicom-judging"><img src="./assets/card-gaicom-judging.svg" width="49%" alt="GAICOM Hackathon Judging" /></a>
+<a href="https://github.com/suraj-nis/gaicom-hackathon-website"><img src="./assets/card-gaicom-website.svg" width="49%" alt="GAICOM Hackathon Website" /></a>
 </p>
 
 ## 💼 Experience
