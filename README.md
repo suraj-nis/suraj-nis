@@ -1,62 +1,107 @@
-<!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F97316,100:7C3AED&text=Suraj%20Nistala&fontColor=ffffff&fontSize=60&fontAlignY=35&desc=iOS%20Developer%20%C2%B7%20CS%20%40%20Rutgers&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Suraj Nistala banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:F97316,50:EA580C,100:7C3AED&text=Suraj%20Nistala&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Mobile%20%2B%20Python%20Developer%20%C2%B7%20CS%20%40%20Rutgers&descAlignY=60&descSize=20&animation=twinkling" width="100%" alt="Suraj Nistala" />
 
-<div align="center">
+<img src="./assets/portrait.svg" align="right" width="250" alt="Dithered portrait of Suraj" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=F97316&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Sam+%F0%9F%91%8B;I+build+iOS+apps+in+Swift+%2B+SwiftUI;I+ship+AI+tools+%26+automation;Hackathon+host+%40+GAICOM" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=F97316&vCenter=true&width=460&lines=Hey%2C+I'm+Suraj+%F0%9F%91%8B;I+build+iOS+apps+in+Swift+%2B+SwiftUI;I+ship+Python+%26+AI+tools;Hackathon+host+%40+GAICOM" alt="Hey, I'm Suraj" />
 
-**CS @ Rutgers (Data Science minor) · I build things end to end: iOS apps, AI tools, and automation people actually use.**
+CS @ **Rutgers** (Data Science minor). I build things end to end: **iOS apps** people actually use, and **Python + AI tools** that automate the boring stuff.
 
 <a href="https://www.linkedin.com/in/suraj-nistala-a013242a9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:suraj.nistala2@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/suraj-nis"><img src="https://komarev.com/ghpvc/?username=suraj-nis&style=for-the-badge&color=F97316&label=PROFILE+VIEWS" alt="Profile views" /></a>
 
-</div>
+<br clear="right" />
 
----
+## 👨‍💻 About me
 
-## 🛠️ What I've shipped
+<table>
+<tr>
+<td valign="top" width="50%">
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🎙️ [**LocalWhisper**](https://github.com/suraj-nis/LocalWhisper) | Local, private voice dictation for macOS. Talk to all your AI agents without sending audio to the cloud | Python · Whisper |
-| ✅ [**today-todo-ios**](https://github.com/suraj-nis/today-todo-ios) | A focused "just today" task list for iPhone | Swift · SwiftUI |
-| 🏆 [**gaicom-judging**](https://github.com/suraj-nis/gaicom-judging) | Judging platform for the GAICOM hackathon I'm hosting | HTML · JS |
-| 🎧 [**DeveloperProducerTag**](https://github.com/suraj-nis/DeveloperProducerTag) | Plays a producer tag every time you `git push` | Shell |
+```swift
+struct Suraj {
+    let school  = "Rutgers · CS + Data Science"
+    let builds  = ["iOS apps", "AI tools", "automation"]
+    let stack   = ["Swift", "SwiftUI", "Firebase"]
+    var shipping = "GAICOM hackathon judging"
+}
+```
+
+</td>
+<td valign="top" width="50%">
+
+```python
+suraj = {
+    "role":  "mobile + python dev",
+    "into":  ["LLMs", "RAG", "CI/CD"],
+    "stack": ["Python", "Flask", "LangChain"],
+    "next":  "iOS open source this winter",
+}
+```
+
+</td>
+</tr>
+</table>
+
+## 📱 iOS apps
+
+<table>
+<tr>
+<td align="center" width="25%" valign="top">
+<img src="./assets/icon-lancersync.svg" width="88" alt="Lancer Sync icon" /><br/>
+<b>Lancer Sync</b><br/>
+<sub>Rate & review Livingston High AP courses, with real-time student chat.<br/>📲 Shipped to the App Store · 🥈 FBLA States</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<img src="./assets/icon-namaste.svg" width="88" alt="Namaste Global icon" /><br/>
+<b>Namaste Global</b><br/>
+<sub>Class & event sign-ups for a summer camp, with Firebase auth and push notifications.<br/>👩‍🎓 Used by 20+ students</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<img src="./assets/icon-hurricane.svg" width="88" alt="Hurricane Service icon" /><br/>
+<b>Hurricane Service</b><br/>
+<sub>Finds nearby shelters in a disaster, LoRa messaging when cell is down, plus an AI help bot.<br/>🏛️ NJ Congressional App Fair</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/suraj-nis/today-todo-ios"><img src="./assets/icon-today.svg" width="88" alt="Today icon" /></a><br/>
+<a href="https://github.com/suraj-nis/today-todo-ios"><b>Today</b></a><br/>
+<sub>A calm, just-today task list with a home-screen widget.<br/>🛠️ Swift · SwiftUI · WidgetKit</sub>
+</td>
+</tr>
+</table>
+
+## 🐍 Fun Python builds
+
+<p>
+<a href="https://github.com/suraj-nis/LocalWhisper"><img src="./assets/card-localwhisper.svg" width="49%" alt="LocalWhisper" /></a>
+<a href="https://github.com/suraj-nis/DeveloperProducerTag"><img src="./assets/card-producertag.svg" width="49%" alt="DeveloperProducerTag" /></a>
+</p>
+
+## 🏆 Shipped for real users
+
+<p>
+<a href="https://github.com/suraj-nis/gaicom-judging"><img src="./assets/card-gaicom-judging.svg" width="49%" alt="GAICOM Hackathon Judging" /></a>
+</p>
 
 ## 💼 Experience
 
-- **Software Engineering Intern, FIS:** built an internal AI chatbot for FIS employees
-- **Intern, [GAICOM](https://gaicom.org):** building demo AI agents and running hackathons that teach students and local businesses practical AI
-
-## 🔭 Right now
-
-- 🏁 Hosting the GAICOM hackathon and building its judging site
-- 🌱 Contributing to iOS open source this winter
-- 🤖 Exploring robotics / physical AI on the side
+- **Software Development Engineering Intern, FIS:** built an internal AI chatbot for FIS employees
+- **Software Development Engineering Intern, [GAICOM](https://gaicom.org):** AI agents, an auto-generated AI newsletter, and community AI events
+- **iOS Engineering Intern, Namaste Global Foundation:** shipped the camp's iOS app
 
 ## 🧰 Tools I reach for
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=swift,python,js,html,css,git,github,githubactions,vscode,linux&theme=dark&perline=10" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=swift,python,java,js,html,css,firebase,flask,angular,git,githubactions&theme=dark&perline=11" alt="Skills" />
 </p>
 
-## 📈 Activity
+## 🔭 Right now
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=suraj-nis&theme=tokyonight&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=F97316" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suraj-nis/suraj-nis/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/suraj-nis/suraj-nis/output/github-snake.svg" alt="Snake eating my contributions" />
-  </picture>
-</p>
+- 🏁 Hosting the GAICOM hackathon and running its judging site
+- 🌱 Contributing to iOS open source this winter
+- 🤖 Exploring robotics / physical AI on the side
 
 ## 🏫 Around campus
 
 **RUMAD** (Rutgers Mobile App Dev) · **HackRU** · **BITS**
 
-<!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7C3AED,100:F97316&section=footer" width="100%" alt="" />
