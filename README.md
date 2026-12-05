@@ -91,4 +91,4 @@ suraj = {
 
 **RUMAD** (Rutgers Mobile App Dev) · **HackRU** · **BITS**
 
-<p align="center"><picture><img src="https://raw.githubusercontent.com/suraj-nis/suraj-nis/output/knight-board.svg" width="100%" alt="" /></picture></p>
+<p align="center"><picture><img src="https://raw.githubusercontent.com/suraj-nis/suraj-nis/output/knight-board.svg?v=2" width="100%" alt="" /></picture></p>
