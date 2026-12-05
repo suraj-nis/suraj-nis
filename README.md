@@ -1,4 +1,4 @@
-<picture><img src="./assets/banner.svg" width="100%" alt="Suraj Nistala" /></picture>
+<picture><img src="./assets/banner.svg?v=2" width="100%" alt="Suraj Nistala" /></picture>
 
 <picture><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=F97316&vCenter=true&width=460&lines=Hey%2C+I'm+Suraj+%F0%9F%91%8B;I+build+iOS+apps+%F0%9F%93%B1;I+ship+Python+%2B+AI+%F0%9F%90%8D;Hackathon+host+%40+GAICOM" alt="Hey, I'm Suraj" /></picture>
 
