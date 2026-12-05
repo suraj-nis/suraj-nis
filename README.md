@@ -1,6 +1,4 @@
-<picture><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F97316,50:EA580C,100:7C3AED&text=Suraj%20Nistala&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Mobile%20%2B%20Python%20Developer%20%C2%B7%20CS%20%40%20Rutgers&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Suraj Nistala" /></picture>
-
-<p align="center"><picture><img src="./assets/icons-strip.svg" width="100%" alt="" /></picture></p>
+<picture><img src="./assets/banner.svg" width="100%" alt="Suraj Nistala" /></picture>
 
 <picture><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=F97316&vCenter=true&width=460&lines=Hey%2C+I'm+Suraj+%F0%9F%91%8B;I+build+iOS+apps+%F0%9F%93%B1;I+ship+Python+%2B+AI+%F0%9F%90%8D;Hackathon+host+%40+GAICOM" alt="Hey, I'm Suraj" /></picture>
 
