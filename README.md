@@ -48,10 +48,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suraj-nis&theme=tokyo-night&hide_border=true&color=F97316&line=7C3AED&point=ffffff&area=true" width="100%" alt="Contribution graph" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suraj-nis/suraj-nis/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/suraj-nis/suraj-nis/output/github-snake.svg" alt="Snake eating my contributions" />
