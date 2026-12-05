@@ -12,14 +12,14 @@ CS @ **Rutgers** (Data Science minor). I build things end to end: **iOS apps** p
 <table>
 <tr>
 <td align="center" width="25%" valign="top">
-<picture><img src="./assets/icon-lancersync.svg" width="88" alt="Lancer Sync icon" /></picture><br/>
-<b>Lancer Sync</b><br/>
-<sub>Rate & review Livingston High AP courses, with real-time student chat.<br/>📲 Shipped to the App Store · 🥈 FBLA States</sub>
-</td>
-<td align="center" width="25%" valign="top">
 <picture><img src="./assets/icon-namaste.svg" width="88" alt="Namaste Global icon" /></picture><br/>
 <b>Namaste Global</b><br/>
 <sub>Class & event sign-ups for a summer camp, with Firebase auth and push notifications.<br/>👩‍🎓 Used by 20+ students</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<a href="https://github.com/suraj-nis/today-todo-ios"><img src="./assets/icon-today.svg" width="88" alt="Today icon" /></a><br/>
+<a href="https://github.com/suraj-nis/today-todo-ios"><b>Today</b></a><br/>
+<sub>A focused, today-only task list built with Claude Code + Claude Design, as a showcase of good practices for building apps with AI.<br/>🤖 Swift · SwiftUI · WidgetKit</sub>
 </td>
 <td align="center" width="25%" valign="top">
 <picture><img src="./assets/icon-hurricane.svg" width="88" alt="Hurricane Service icon" /></picture><br/>
@@ -27,9 +27,9 @@ CS @ **Rutgers** (Data Science minor). I build things end to end: **iOS apps** p
 <sub>Finds nearby shelters in a disaster, LoRa messaging when cell is down, plus an AI help bot.<br/>🏛️ NJ Congressional App Fair</sub>
 </td>
 <td align="center" width="25%" valign="top">
-<a href="https://github.com/suraj-nis/today-todo-ios"><img src="./assets/icon-today.svg" width="88" alt="Today icon" /></a><br/>
-<a href="https://github.com/suraj-nis/today-todo-ios"><b>Today</b></a><br/>
-<sub>A calm, just-today task list with a home-screen widget.<br/>🛠️ Swift · SwiftUI · WidgetKit</sub>
+<picture><img src="./assets/icon-lancersync.svg" width="88" alt="Lancer Sync icon" /></picture><br/>
+<b>Lancer Sync</b><br/>
+<sub>Rate & review Livingston High AP courses, with real-time student chat.<br/>📲 Shipped to the App Store · 🥈 FBLA States</sub>
 </td>
 </tr>
 </table>
