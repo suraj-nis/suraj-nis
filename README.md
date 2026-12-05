@@ -9,26 +9,6 @@ CS @ **Rutgers** (Data Science minor). I build things end to end: **iOS apps** p
 <a href="https://www.linkedin.com/in/suraj-nistala-a013242a9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:suraj.nistala2@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-## 👨‍💻 About me
-
-```swift
-struct Suraj {
-    let school  = "Rutgers · CS + Data Science"
-    let builds  = ["iOS apps", "AI tools", "automation"]
-    let stack   = ["Swift", "SwiftUI", "Firebase"]
-    var shipping = "GAICOM hackathon judging"
-}
-```
-
-```python
-suraj = {
-    "role":  "mobile + python dev",
-    "into":  ["LLMs", "RAG", "CI/CD"],
-    "stack": ["Python", "Flask", "LangChain"],
-    "next":  "iOS open source this winter",
-}
-```
-
 ## 📱 iOS apps
 
 <table>
@@ -90,5 +70,7 @@ suraj = {
 ## 🏫 Around campus
 
 **RUMAD** (Rutgers Mobile App Dev) · **HackRU** · **BITS**
+
+## ♞ Contributions
 
 <p align="center"><picture><img src="https://raw.githubusercontent.com/suraj-nis/suraj-nis/output/knight-board.svg?v=3" width="100%" alt="" /></picture></p>
