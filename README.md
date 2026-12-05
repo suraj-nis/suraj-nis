@@ -1,5 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F97316,50:EA580C,100:7C3AED&text=Suraj%20Nistala&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Mobile%20%2B%20Python%20Developer%20%C2%B7%20CS%20%40%20Rutgers&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Suraj Nistala" />
 
+<p align="center"><img src="./assets/icons-strip.svg" width="100%" alt="" /></p>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=F97316&vCenter=true&width=460&lines=Hey%2C+I'm+Suraj+%F0%9F%91%8B;I+build+iOS+apps+%F0%9F%93%B1;I+ship+Python+%2B+AI+%F0%9F%90%8D;Hackathon+host+%40+GAICOM" alt="Hey, I'm Suraj" />
 
 CS @ **Rutgers** (Data Science minor). I build things end to end: **iOS apps** people actually use, and **Python + AI tools** that automate the boring stuff.
@@ -89,4 +91,4 @@ suraj = {
 
 **RUMAD** (Rutgers Mobile App Dev) · **HackRU** · **BITS**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7C3AED,100:F97316&section=footer" width="100%" alt="" />
+<p align="center"><img src="./assets/chess-footer.svg" width="200" alt="" /></p>
