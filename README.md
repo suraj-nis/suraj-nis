@@ -2,7 +2,7 @@
 
 <img src="./assets/portrait.svg" align="right" width="200" alt="Dithered portrait of Suraj" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2800&pause=900&color=F97316&vCenter=true&width=300&lines=Hey%2C+I'm+Suraj+%F0%9F%91%8B;I+build+iOS+apps+in+Swift+%2B+SwiftUI;I+ship+Python+%26+AI+tools;Hackathon+host+%40+GAICOM" alt="Hey, I'm Suraj" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2800&pause=900&color=F97316&vCenter=true&width=300&lines=Hey%2C+I'm+Suraj+%F0%9F%91%8B;I+build+iOS+apps+%F0%9F%93%B1;I+ship+Python+%2B+AI+%F0%9F%90%8D;Hackathon+host+%40+GAICOM" alt="Hey, I'm Suraj" />
 
 CS @ **Rutgers** (Data Science minor). I build things end to end: **iOS apps** people actually use, and **Python + AI tools** that automate the boring stuff.
 
